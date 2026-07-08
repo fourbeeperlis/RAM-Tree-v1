@@ -474,6 +474,49 @@ export const aiInsights: InsightRecord[] = [
   },
 ];
 
+export const portalMission = {
+  title: "Preserving heritage. Connecting generations.",
+  description:
+    "A centralized digital platform to manage, preserve, verify, and explore Alawiyyin genealogy records across Malaysia through a dignified and trustworthy experience.",
+};
+
+export const portalMissionPoints = [
+  "Centralized registry for genealogy data (nasab / salasilah).",
+  "Secure verification workflow supported by documents and committee governance.",
+  "Branch-based navigation across Malaysian states and generations.",
+  "Heritage storytelling through migration history and historical timeline.",
+];
+
+export const portalAnnouncements = [
+  {
+    id: "a1",
+    dateLabel: "Latest Update",
+    title: "Genealogy records verification is now open for submissions",
+    summary:
+      "Members are encouraged to upload supporting documents to strengthen lineage confidence and preserve family history for future generations.",
+    ctaLabel: "Open Family Search",
+    href: "/search",
+  },
+  {
+    id: "a2",
+    dateLabel: "Community Notice",
+    title: "Branch coordinators are invited to review incomplete profiles",
+    summary:
+      "Committee reviewers can prioritize duplicates, missing documents, and conflict cases to maintain a high-integrity registry.",
+    ctaLabel: "View Analytics",
+    href: "/analytics",
+  },
+  {
+    id: "a3",
+    dateLabel: "Heritage Archive",
+    title: "Historical documents can be linked to individuals and events",
+    summary:
+      "Link manuscripts, certificates, and photographs to profiles so the family timeline becomes a living archive rather than a static database.",
+    ctaLabel: "Open Timeline",
+    href: "/timeline",
+  },
+];
+
 export const roadmapPhases = [
   {
     label: "Phase 1",

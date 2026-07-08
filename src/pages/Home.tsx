@@ -2,7 +2,15 @@ import { Panel } from "@/components/common/Panel";
 import { SectionHeading } from "@/components/common/SectionHeading";
 import { StatCard } from "@/components/common/StatCard";
 import { SiteLayout } from "@/components/layout/SiteLayout";
-import { branches, documentHighlights, metrics, roadmapPhases } from "@/data/demoData";
+import {
+  branches,
+  documentHighlights,
+  metrics,
+  portalAnnouncements,
+  portalMission,
+  portalMissionPoints,
+  roadmapPhases,
+} from "@/data/demoData";
 import {
   ArrowRight,
   BadgeCheck,
@@ -14,6 +22,7 @@ import {
   Network,
   ScrollText,
   Shield,
+  Sparkles,
 } from "lucide-react";
 import { Link } from "react-router-dom";
 
@@ -81,7 +90,7 @@ export default function Home() {
         </section>
 
         <section className="grid gap-6 xl:grid-cols-[1.25fr_0.95fr]">
-          <Panel className="p-8">
+          <Panel className="p-6 sm:p-8">
             <SectionHeading
               eyebrow="Platform Vision"
               title="Built to feel like a heritage institution, not ordinary software."
@@ -111,24 +120,72 @@ export default function Home() {
             </div>
           </Panel>
 
-          <Panel className="overflow-hidden p-0">
-            <div className="border-b border-white/60 p-6">
-              <p className="text-xs font-semibold uppercase tracking-[0.26em] text-[--color-primary]">Community Initiative</p>
-              <h3 className="mt-4 font-display text-4xl leading-none">Digital genealogy mission</h3>
-              <p className="mt-4 text-sm leading-7 text-[--color-muted]">
-                The platform supports a centralized genealogy registry, family tree visualization, secure data storage, and structured verification workflows.
-              </p>
-            </div>
-            <img
-              src="/branding/project-brief.jpg"
-              alt="Rabithah project brief"
-              className="h-[340px] w-full object-cover object-top"
-            />
-          </Panel>
+          <div className="space-y-6">
+            <Panel className="p-6 sm:p-8">
+              <p className="text-xs font-semibold uppercase tracking-[0.26em] text-[--color-primary]">Mission</p>
+              <h3 className="mt-4 font-display text-4xl leading-none">{portalMission.title}</h3>
+              <p className="mt-4 text-sm leading-7 text-[--color-muted]">{portalMission.description}</p>
+              <div className="mt-6 space-y-3">
+                {portalMissionPoints.map((point) => (
+                  <div key={point} className="flex gap-3 rounded-[22px] bg-[--color-surface-strong] p-4">
+                    <div className="mt-1 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-white text-[--color-primary]">
+                      <Sparkles className="h-4 w-4" />
+                    </div>
+                    <p className="text-sm leading-7 text-[--color-muted]">{point}</p>
+                  </div>
+                ))}
+              </div>
+              <div className="mt-6 flex flex-wrap gap-3">
+                <Link
+                  to="/about"
+                  className="rounded-full bg-[--color-primary] px-5 py-3 text-sm font-semibold text-white transition hover:bg-[--color-primary-deep]"
+                >
+                  Learn more
+                </Link>
+                <Link
+                  to="/search"
+                  className="rounded-full border border-[rgba(15,74,58,0.12)] px-5 py-3 text-sm font-semibold text-[--color-ink]"
+                >
+                  Open Family Search
+                </Link>
+              </div>
+            </Panel>
+
+            <Panel className="p-6 sm:p-8">
+              <SectionHeading
+                eyebrow="Announcements"
+                title="Updates and community notices"
+                description="Official updates, verification notices, and archive initiatives to keep the community aligned."
+              />
+              <div className="mt-8 space-y-4">
+                {portalAnnouncements.map((announcement) => (
+                  <div
+                    key={announcement.id}
+                    className="rounded-[24px] border border-[rgba(15,74,58,0.08)] bg-white/70 p-5"
+                  >
+                    <p className="text-xs font-semibold uppercase tracking-[0.26em] text-[--color-primary]">
+                      {announcement.dateLabel}
+                    </p>
+                    <h4 className="mt-3 font-display text-3xl leading-none text-[--color-ink]">
+                      {announcement.title}
+                    </h4>
+                    <p className="mt-4 text-sm leading-7 text-[--color-muted]">{announcement.summary}</p>
+                    <Link
+                      to={announcement.href}
+                      className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-[--color-primary]"
+                    >
+                      {announcement.ctaLabel}
+                      <ArrowRight className="h-4 w-4" />
+                    </Link>
+                  </div>
+                ))}
+              </div>
+            </Panel>
+          </div>
         </section>
 
         <section className="grid gap-6 lg:grid-cols-[1.1fr_0.9fr]">
-          <Panel className="p-8">
+          <Panel className="p-6 sm:p-8">
             <SectionHeading
               eyebrow="Strategic Roadmap"
               title="A practical path from launch to national scale."
@@ -152,7 +209,7 @@ export default function Home() {
             </div>
           </Panel>
 
-          <Panel className="p-8">
+          <Panel className="p-6 sm:p-8">
             <SectionHeading
               eyebrow="Trust Markers"
               title="Designed for committees, researchers, and leadership."
@@ -186,7 +243,7 @@ export default function Home() {
         </section>
 
         <section className="grid gap-6 lg:grid-cols-[0.95fr_1.05fr]">
-          <Panel className="p-8">
+          <Panel className="p-6 sm:p-8">
             <SectionHeading
               eyebrow="Branch Coverage"
               title="Built around recognizable lineage structure."
@@ -216,12 +273,12 @@ export default function Home() {
             </div>
           </Panel>
 
-          <Panel className="flex flex-col justify-between p-8">
+          <Panel className="flex flex-col justify-between p-6 sm:p-8">
             <div>
               <p className="text-xs font-semibold uppercase tracking-[0.26em] text-[--color-primary]">
                 How to Explore
               </p>
-              <h3 className="mt-4 font-display text-5xl leading-none">
+              <h3 className="mt-4 font-display text-4xl leading-none sm:text-5xl">
                 Navigate the platform in three steps.
               </h3>
             </div>

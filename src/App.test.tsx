@@ -17,4 +17,10 @@ describe("Rabithah platform app", () => {
 
     expect(screen.getAllByRole("link", { name: /family search/i }).length).toBeGreaterThan(0);
   });
+
+  it("renders the about page route", () => {
+    window.history.pushState({}, "", "/about");
+    render(<App />);
+    expect(screen.getByText("About the Digital Heritage Platform")).toBeInTheDocument();
+  });
 });

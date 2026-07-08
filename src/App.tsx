@@ -1,6 +1,8 @@
 import { BrowserRouter as Router, Navigate, Route, Routes } from "react-router-dom";
+import ScrollToTop from "@/components/common/ScrollToTop";
 import { featuredPersonId } from "@/data/demoData";
 import AnalyticsPage from "@/pages/AnalyticsPage";
+import AboutPage from "@/pages/AboutPage";
 import BranchesPage from "@/pages/BranchesPage";
 import Home from "@/pages/Home";
 import ProfilePage from "@/pages/ProfilePage";
@@ -11,8 +13,10 @@ import TreePage from "@/pages/TreePage";
 export default function App() {
   return (
     <Router>
+      <ScrollToTop />
       <Routes>
         <Route path="/" element={<Home />} />
+        <Route path="/about" element={<AboutPage />} />
         <Route path="/search" element={<SearchPage />} />
         <Route path="/profile/:personId" element={<ProfilePage />} />
         <Route path="/tree/:personId" element={<TreePage />} />
