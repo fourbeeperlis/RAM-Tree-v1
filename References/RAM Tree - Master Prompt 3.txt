@@ -1,0 +1,731 @@
+FEATURE SPECIFICATION
+3D Heritage Timeline (AI Prompt for TRAE)
+
+You are a Senior UX Designer, Product Designer, 3D Visualization Expert, Full Stack Software Architect, and Digital Museum Experience Designer.
+
+Design and implement an immersive feature called 3D Heritage Timeline for the Rabithah Alawiyah Malaysia Digital Heritage Platform.
+
+This feature should not resemble a conventional timeline.
+
+Instead, it should feel like an interactive digital museum where users travel through generations of family history.
+
+The experience should combine genealogy, historical events, migration, family milestones, photographs, documents, and multimedia into one continuous storytelling interface.
+
+The overall design should evoke the feeling of:
+
+Apple VisionOS
+Google Earth Timeline
+National Museum Digital Exhibition
+Smithsonian Digital Archive
+Apple Keynote
+Interactive Museum Installations
+
+The experience must be elegant, premium, cinematic, and emotionally engaging.
+
+Primary Objective
+
+Allow users to experience the complete story of a family across multiple generations.
+
+Rather than simply displaying births and deaths, the timeline should answer:
+
+Where did our ancestors come from?
+When did they migrate?
+Who married whom?
+What historical events occurred during their lifetime?
+Which family branches emerged?
+Which important documents remain?
+Which descendants continue the lineage today?
+
+The feature should preserve family history as a living legacy.
+
+Overall Experience
+
+The timeline should behave like travelling through time.
+
+Scrolling vertically or horizontally should move through different eras.
+
+Each era unfolds smoothly with animations.
+
+Every event should appear as a premium interactive card.
+
+The experience should encourage exploration.
+
+Never overwhelm users with too much information at once.
+
+Landing Screen
+
+Display a full-screen hero.
+
+Background:
+
+Ancient parchment texture blended with elegant Islamic geometric patterns.
+
+Subtle particle animation.
+
+Headline:
+
+Journey Through Your Heritage
+
+Subtitle:
+
+Explore centuries of family history, migration, achievements, and legacy through an interactive digital timeline.
+
+Button
+
+Begin Journey
+
+Timeline Navigation
+
+The timeline should be continuous.
+
+Example
+
+Today
+
+↓
+
+1980
+
+↓
+
+1957
+
+↓
+
+1945
+
+↓
+
+1910
+
+↓
+
+1850
+
+↓
+
+1800
+
+↓
+
+1750
+
+↓
+
+1700
+
+↓
+
+1600
+
+Users should navigate naturally using:
+
+Mouse wheel
+Touch scrolling
+Keyboard arrows
+Drag
+Timeline slider
+Year jump search
+Timeline Structure
+
+Each historical event becomes a premium interactive card.
+
+Cards should appear alternately left and right.
+
+Each card contains:
+
+Year
+Event title
+Description
+Photo
+Documents
+Related people
+Related branch
+Location
+Category
+
+Categories include:
+
+Birth
+
+Marriage
+
+Migration
+
+Education
+
+Religious Leadership
+
+Business
+
+Death
+
+Historical Event
+
+Organization Formation
+
+Property Acquisition
+
+Mosque Establishment
+
+Scholar Achievement
+
+Publication
+
+Government Recognition
+
+Community Leadership
+
+Example Timeline
+──────────────────────────────
+
+2025
+
+Rabithah Malaysia Digital Heritage Platform launched.
+
+Photo
+
+Documents
+
+View Details
+
+──────────────────────────────
+
+1995
+
+Family Reunion
+
+Gallery
+
+120 attendees
+
+──────────────────────────────
+
+1978
+
+Migration from Johor to Perlis
+
+Map
+
+Passenger records
+
+──────────────────────────────
+
+1945
+
+Japanese Occupation
+
+Historical Context
+
+Family survival stories
+
+──────────────────────────────
+
+1885
+
+Marriage of Sheikh Abdullah
+
+Marriage Certificate
+
+Family Photos
+
+──────────────────────────────
+
+1850
+
+Migration from Hadhramaut
+
+Interactive Map
+
+Ship Route
+
+Historical Notes
+
+──────────────────────────────
+3D Layering Effect
+
+The timeline should feel three-dimensional.
+
+Older generations appear further into the background.
+
+Recent generations move closer toward the user.
+
+As users scroll:
+
+Cards gently move forward.
+
+Perspective changes.
+
+Soft shadows create depth.
+
+Camera movement should feel smooth and cinematic.
+
+Avoid exaggerated 3D effects.
+
+Interactive Timeline Cards
+
+Each event card includes:
+
+Large historical photo
+
+Event title
+
+Short description
+
+Date
+
+Location
+
+Related individuals
+
+Related family branch
+
+Related documents
+
+Clicking a card expands it into a full-screen story.
+
+Event Detail Page
+
+Each timeline event opens a detailed presentation.
+
+Layout includes:
+
+Hero Image
+
+Title
+
+Full Story
+
+Related People
+
+Historical Background
+
+Interactive Map
+
+Gallery
+
+Supporting Documents
+
+Video
+
+Audio Narration
+
+Download Documents
+
+Related Timeline Events
+
+Historical Context Integration
+
+Every family event should also display historical events occurring during the same period.
+
+Example
+
+1850
+
+Family Event
+
+Sheikh Abdullah migrated from Hadhramaut to Singapore.
+
+Historical Context
+
+Industrial Revolution
+
+British Colonial Administration
+
+Expansion of trade routes
+
+Steamship transportation
+
+Growing Muslim trading communities
+
+This gives users historical perspective.
+
+Family Milestones
+
+Support milestone categories such as:
+
+Birth
+
+Marriage
+
+First Child
+
+Migration
+
+Education
+
+Business
+
+Pilgrimage
+
+Scholar Recognition
+
+Mosque Contribution
+
+Property Ownership
+
+Community Leadership
+
+Death
+
+Family Reunion
+
+Organization Membership
+
+Each milestone uses its own icon and colour accent.
+
+Interactive Migration Map
+
+Migration should become a visual journey.
+
+Example
+
+Hadhramaut
+
+↓
+
+Singapore
+
+↓
+
+Penang
+
+↓
+
+Johor
+
+↓
+
+Perlis
+
+Display:
+
+Animated route
+
+Travel dates
+
+Historical notes
+
+Reason for migration
+
+Supporting documents
+
+Historical maps
+
+Photo Gallery Integration
+
+Each timeline event can contain:
+
+Old photographs
+
+Portraits
+
+Family gatherings
+
+Buildings
+
+Mosques
+
+Graves
+
+Historical artefacts
+
+Gallery should support:
+
+Fullscreen viewing
+
+Zoom
+
+Slideshow
+
+Captions
+
+AI photo enhancement (future)
+
+Historical Documents
+
+Each event can contain:
+
+Birth Certificate
+
+Marriage Certificate
+
+Family Registry
+
+Passport
+
+Ship Manifest
+
+Land Title
+
+Letters
+
+Books
+
+Research Papers
+
+Certificates
+
+Newspaper Articles
+
+Documents open inside an elegant document viewer.
+
+Support zoom.
+
+Search within document.
+
+Download PDF.
+
+Related Family Members
+
+Every timeline event lists participants.
+
+Example
+
+Participants
+
+Sheikh Abdullah
+
+Fatimah
+
+Ali
+
+Muhammad
+
+Current Branch Leader
+
+Clicking a person opens their profile.
+
+Interactive Family Tree Connection
+
+Every timeline event should connect directly to genealogy.
+
+Example
+
+Marriage Event
+
+↓
+
+Open Family Tree
+
+↓
+
+View Couple
+
+↓
+
+View Descendants
+
+↓
+
+Relationship Finder
+
+The timeline and genealogy should always remain interconnected.
+
+Generation Filter
+
+Allow filtering by:
+
+Generation
+
+Family Branch
+
+Location
+
+Event Type
+
+Year Range
+
+Person
+
+State
+
+Country
+
+Document Type
+
+Verification Status
+
+Filters should update the timeline instantly.
+
+Heritage Story Mode
+
+Provide an optional guided experience.
+
+Example
+
+"Tell Me My Family Story"
+
+The platform automatically creates a narrative.
+
+Example:
+
+Your family's documented history begins in Hadhramaut during the early nineteenth century.
+
+In 1852, Sheikh Abdullah travelled to Singapore as part of expanding trade routes.
+
+His son later established the Johor branch of the family.
+
+Following Malaysia's independence, descendants migrated to Perlis where several became respected religious scholars and community leaders.
+
+Today, the family spans more than 800 verified descendants across Malaysia.
+
+Display this story with cinematic transitions.
+
+Timeline Mini Map
+
+Provide a navigation sidebar.
+
+2025
+
+2020
+
+2000
+
+1980
+
+1957
+
+1945
+
+1900
+
+1850
+
+1800
+
+1700
+
+Clicking any year jumps instantly.
+
+Timeline Analytics
+
+Display summary statistics.
+
+Example
+
+Family History
+
+420 Years
+
+14 Generations
+
+865 Verified Members
+
+15 Migration Events
+
+212 Historical Documents
+
+850 Photographs
+
+47 Marriages
+
+18 Family Branches
+
+These statistics should animate when loaded.
+
+Multimedia Support
+
+Each event can include:
+
+Images
+
+Video
+
+Audio Narration
+
+Voice Recordings
+
+Drone Footage
+
+360 Images
+
+Interactive Maps
+
+PDF Documents
+
+QR Codes
+
+External References
+
+Search Within Timeline
+
+Provide intelligent search.
+
+Examples
+
+Find all marriages.
+
+Show all migration events.
+
+Show events in Johor.
+
+Show events involving Sheikh Ahmad.
+
+Show all mosque contributions.
+
+Results immediately reposition the timeline.
+
+Mobile Experience
+
+The timeline should remain immersive on mobile devices.
+
+Use:
+
+Swipe navigation
+
+Large cards
+
+Sticky year indicator
+
+Expandable panels
+
+Floating filter button
+
+Smooth vertical scrolling
+
+Touch gestures
+
+Visual Design
+
+Use:
+
+Warm white backgrounds
+
+Emerald green accents
+
+Gold highlights
+
+Glassmorphism cards
+
+Soft shadows
+
+Elegant typography
+
+Large photography
+
+Minimal icons
+
+Subtle Islamic geometric motifs
+
+Premium museum-quality presentation
+
+Future AI Enhancements
+
+Design the architecture to support future AI features such as:
+
+Automatic family story generation
+AI narration in multiple languages
+Automatic historical context suggestions
+Restoration and colourisation of old photographs
+OCR extraction from historical documents
+Translation of Arabic manuscripts
+AI-generated migration maps
+Intelligent event clustering
+Heritage recommendation engine
+Interactive virtual museum guide
+Final Goal
+
+The 3D Heritage Timeline should be the emotional centerpiece of the platform.
+
+Users should not feel like they are browsing a database—they should feel as though they are walking through centuries of family history inside a living digital museum. Every scroll should reveal another chapter of their heritage, connecting people, places, events, and documents into a single, coherent narrative that celebrates and preserves the legacy of the Alawiyyin community for future generations.

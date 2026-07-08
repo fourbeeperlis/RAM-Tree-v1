@@ -1,0 +1,775 @@
+MASTER PROMPT 
+
+Project
+
+Create a modern, elegant and professional web application prototype called
+
+Rabithah Alawiyah Malaysia
+Digital Heritage & Genealogy Platform
+
+This platform is designed for managing, preserving and visualizing the genealogy (Nasab / Salasilah) of Alawiyyin families throughout Malaysia.
+
+The objective is to create a platform that feels like a combination of:
+
+Ancestry.com
+Apple Human Interface
+Malaysian Government Digital Portal
+Islamic Heritage Institution
+
+The website must feel prestigious, trustworthy, elegant and timeless rather than like ordinary business software.
+
+Design Language
+
+Theme
+
+Modern Minimalist
+
+Luxury Government Portal
+
+Islamic Heritage
+
+Premium
+
+Soft
+
+Professional
+
+Avoid dark mode.
+
+Colour Palette
+
+Primary
+
+Emerald Green (#0F6B4F)
+
+Secondary
+
+Deep Forest Green (#0D4E3A)
+
+Accent
+
+Gold (#C8A24A)
+
+Background
+
+Warm White (#FAFAF8)
+
+Cards
+
+White
+
+Text
+
+Dark Gray
+
+Borders
+
+Very light gray
+
+Typography
+
+Use modern fonts
+
+Heading
+
+Poppins Bold
+
+Body
+
+Inter
+
+Arabic
+
+Amiri
+
+Large spacing
+
+Rounded corners
+
+Soft shadows
+
+Premium appearance
+
+Decorative Elements
+
+Use subtle Islamic geometric patterns in the background.
+
+Use soft Arabic calligraphy watermark.
+
+Use elegant line icons.
+
+Use generous whitespace.
+
+Avoid crowded layouts.
+
+Overall Navigation
+
+Top Navigation
+
+Home
+
+About
+
+Family Search
+
+Family Branches
+
+Digital Archive
+
+Knowledge Centre
+
+Events
+
+Contact
+
+Login
+
+Homepage Layout
+
+Hero Section
+
+Large background image showing multiple generations of an Islamic family.
+
+Headline
+
+"Preserving Heritage. Connecting Generations."
+
+Subtitle
+
+Official Digital Genealogy Platform of Rabithah Alawiyah Malaysia
+
+Buttons
+
+Search Family
+
+Explore Heritage
+
+Statistics Section
+
+Display beautiful statistic cards.
+
+18,356
+
+Verified Members
+
+915
+
+Family Branches
+
+14
+
+States
+
+257 Years
+
+Historical Records
+
+Feature Cards
+
+Interactive Family Tree
+
+Search Family
+
+Digital Archive
+
+Historical Timeline
+
+Relationship Finder
+
+Secure Verification
+
+Latest News
+
+Events
+
+Historical Articles
+
+Organization announcements
+
+Footer
+
+Organization
+
+Quick Links
+
+Contact
+
+Social Media
+
+Copyright
+
+Public Search Page
+
+Large Google-style search box.
+
+Allow searching by
+
+Name
+
+Family Name
+
+Father Name
+
+Mother Name
+
+State
+
+Country
+
+Branch
+
+Generation
+
+Search results appear as beautiful cards.
+
+Each card contains
+
+Photo
+
+Name
+
+Family
+
+Location
+
+Generation
+
+Verified Badge
+
+View Profile button
+
+Individual Profile Page
+
+Modern profile design.
+
+Large profile photo.
+
+Name
+
+Arabic Name
+
+Verification badge
+
+Biography
+
+Birth
+
+Death
+
+Parents
+
+Spouse
+
+Children
+
+Siblings
+
+Family Branch
+
+Occupation
+
+Location
+
+Documents
+
+Timeline
+
+Buttons
+
+View Family Tree
+
+Find Relationship
+
+Download Record
+
+Suggest Correction
+
+Interactive Family Tree
+
+This is the core feature.
+
+Do NOT display the entire family tree.
+
+Instead create a dynamic tree centered around the selected individual.
+
+The tree should resemble Google Maps.
+
+Users can
+
+Zoom
+
+Pan
+
+Drag
+
+Expand nodes
+
+Collapse nodes
+
+Click people
+
+Move between relatives
+
+Every person appears as a premium card.
+
+Card contains
+
+Photo
+
+Name
+
+Birth year
+
+Verification icon
+
+Clicking a card loads another branch.
+
+Lazy loading.
+
+Infinite navigation.
+
+Family Branch Explorer
+
+Tree navigation similar to Windows Explorer.
+
+Malaysia
+
+↓
+
+Family Clan
+
+↓
+
+Branch
+
+↓
+
+Sub Branch
+
+↓
+
+Individuals
+
+Each level expands smoothly.
+
+Relationship Finder
+
+Allow selecting
+
+Person A
+
+Person B
+
+Display
+
+Relationship path
+
+Distance
+
+Common ancestor
+
+Relationship description
+
+Example
+
+Second Cousin
+
+Third Cousin Once Removed
+
+Uncle
+
+Grandfather
+
+etc.
+
+Historical Timeline
+
+Beautiful horizontal timeline.
+
+Show
+
+Migration
+
+Marriage
+
+Birth
+
+Historical events
+
+Family milestones
+
+Photos
+
+Documents
+
+Digital Archive
+
+Archive style interface.
+
+Categories
+
+Old Photos
+
+Certificates
+
+Birth Records
+
+Marriage Records
+
+Letters
+
+Books
+
+Historical Documents
+
+Search
+
+Filter
+
+Download
+
+Geographic Distribution
+
+Interactive Malaysia map.
+
+Display
+
+Number of family members
+
+Number of branches
+
+Heatmap
+
+Branch locations
+
+Clicking a state filters members.
+
+Knowledge Centre
+
+Articles
+
+History
+
+Scholar Profiles
+
+Books
+
+Research
+
+Videos
+
+Frequently Asked Questions
+
+Member Dashboard
+
+After login.
+
+Dashboard widgets
+
+Welcome
+
+My Profile
+
+My Family
+
+Pending Verification
+
+Notifications
+
+Messages
+
+Recent Activities
+
+Quick Actions
+
+Update Profile
+
+Upload Documents
+
+Invite Family
+
+Find Relative
+
+Generate Tree
+
+Download PDF
+
+Admin Dashboard
+
+Modern analytics dashboard.
+
+Cards
+
+Total Members
+
+Pending Verification
+
+New Registrations
+
+Duplicate Records
+
+Inactive Members
+
+Documents Pending
+
+Charts
+
+Members by State
+
+Members by Branch
+
+Growth
+
+Verification Status
+
+Management Menu
+
+Members
+
+Families
+
+Branches
+
+Documents
+
+Verification
+
+Roles
+
+Permissions
+
+Audit Logs
+
+Settings
+
+Backup
+
+Database Structure
+
+Design the database around graph relationships rather than nested trees.
+
+Tables
+
+Person
+
+Family
+
+Relationship
+
+Marriage
+
+Documents
+
+Photos
+
+Branches
+
+States
+
+Countries
+
+Events
+
+Timeline
+
+Verification
+
+Users
+
+Roles
+
+Permissions
+
+Activity Logs
+
+Relationship table
+
+Parent
+
+Child
+
+Spouse
+
+Adoption
+
+Guardian
+
+Sibling
+
+UX Principles
+
+Never overwhelm users.
+
+Always start from
+
+Search
+
+↓
+
+Profile
+
+↓
+
+Interactive Tree
+
+↓
+
+Expand
+
+↓
+
+Explore
+
+Never display thousands of people simultaneously.
+
+Load only nearby relatives.
+
+Security
+
+Role Based Access
+
+Admin
+
+Moderator
+
+Researcher
+
+Member
+
+Public
+
+Two Factor Authentication
+
+Audit Log
+
+Version History
+
+Encryption
+
+Approval Workflow
+
+Mobile Experience
+
+Bottom Navigation
+
+Home
+
+Search
+
+Tree
+
+Archive
+
+Profile
+
+Large touch-friendly buttons.
+
+Fast loading.
+
+Responsive.
+
+Animations
+
+Use elegant animations.
+
+Fade
+
+Slide
+
+Expand
+
+Smooth zoom
+
+Card hover
+
+Tree expansion
+
+Loading skeletons
+
+Avoid excessive animations.
+
+Visual Style
+
+The final UI should look comparable to
+
+Apple
+
+Notion
+
+Stripe Dashboard
+
+Ancestry.com
+
+Government Digital Service UK
+
+Minimalist luxury.
+
+Additional Premium Features
+
+Include conceptual screens for
+
+QR code member profile
+
+Digital Membership Card
+
+AI-powered relationship finder
+
+Smart duplicate detection
+
+Document verification workflow
+
+Family anniversary reminders
+
+Notable personalities
+
+Family statistics dashboard
+
+Interactive migration map
+
+Family photo gallery
+
+Recent family activities
+
+Generation comparison
+
+Printable family tree (PDF)
+
+Deliverables
+
+Generate a fully responsive prototype including:
+
+Homepage
+About Page
+Search Page
+Search Results
+Individual Profile
+Interactive Family Tree
+Family Branch Explorer
+Historical Timeline
+Digital Archive
+Knowledge Centre
+Geographic Distribution
+Member Dashboard
+Admin Dashboard
+Login & Registration
+Mobile Responsive Layout
+Modern navigation and UI components
+Sample data with at least 100 mock individuals across multiple family branches
+
+Use realistic placeholder names, photos, and relationships to demonstrate the platform's capabilities.
+
+Additional Advice for Your Demo
+
+To maximize your chances of winning the project, I would also include three "wow" features that the client is unlikely to expect:
+
+Interactive Relationship Finder – Select any two individuals and instantly show how they are related, including the common ancestor.
+3D Heritage Timeline – A scrollable timeline that combines family milestones, historical events, photographs, and important documents.
+Family Analytics Dashboard – Visual summaries showing:
+Members by generation
+Distribution by Malaysian state
+Growth over time
+Largest family branches
+Verification progress
+Family migration patterns
+
+These features communicate that you're not just building a genealogy database—you are creating a national digital heritage platform that can preserve and showcase the Alawiyyin legacy for generations. That distinction can make your proposal far more compelling.

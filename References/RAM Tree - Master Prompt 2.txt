@@ -1,0 +1,660 @@
+FEATURE SPECIFICATION
+Interactive Relationship Finder (AI Prompt for TRAE)
+
+You are a Senior Product Designer, Senior UX Designer and Full Stack Software Architect.
+
+Design and implement a premium feature called Interactive Relationship Finder for a modern genealogy platform called Rabithah Alawiyah Malaysia - Digital Heritage Platform.
+
+This feature will become one of the flagship capabilities of the platform and must provide an elegant, intuitive and intelligent way for users to discover how any two registered individuals are related.
+
+The feature must feel like a combination of:
+
+Apple Human Interface Guidelines
+Ancestry.com
+FamilySearch.org
+Notion
+Google Maps navigation
+Modern Government Digital Services
+
+The design should be minimalist, premium, trustworthy and highly interactive.
+
+Avoid clutter.
+
+Use smooth animations.
+
+Use elegant cards.
+
+Maintain generous whitespace.
+
+Overall Objective
+
+Instead of requiring users to manually inspect large family trees, the platform should automatically determine the exact relationship between any two individuals stored in the genealogy database.
+
+The system should intelligently calculate:
+
+Closest common ancestor
+Exact family relationship
+Relationship path
+Generation distance
+Paternal or maternal lineage
+Verification confidence
+Supporting historical records
+
+The experience should feel intelligent, effortless and educational.
+
+User Journey
+
+The feature should guide users through four intuitive steps.
+
+Step 1
+
+Relationship Finder Landing Page
+
+Display a beautiful centered card.
+
+Title
+
+Interactive Relationship Finder
+
+Subtitle
+
+"Discover how two family members are connected through their shared lineage."
+
+Provide two searchable person selectors.
+
+Person A
+
+Search by name...
+
+▼
+
+--------------------------------
+
+Person B
+
+Search by name...
+
+▼
+
+--------------------------------
+
+[ Find Relationship ]
+
+Each search box should support:
+
+Instant search
+Auto-complete
+Profile photo
+Family branch
+Birth year
+Verification badge
+Step 2
+
+Person Selection
+
+After selecting both individuals, display their profile summary side-by-side.
+
+Each profile card should include:
+
+Profile photo
+Full name
+Arabic name (if available)
+Family branch
+Birth year
+State
+Generation
+Verification badge
+
+Example
+
+────────────────────────
+
+Muhammad bin Abdullah
+
+Al Haddad
+
+Generation 8
+
+Johor
+
+Verified
+
+────────────────────────
+
+Display both cards connected by a subtle animated line to indicate comparison.
+
+Step 3
+
+Relationship Analysis
+
+When the user clicks
+
+Find Relationship
+
+Display a premium animated loading sequence.
+
+Instead of a generic spinner, show:
+
+"Tracing family lineage..."
+
+"Finding common ancestor..."
+
+"Analyzing genealogy records..."
+
+"Calculating relationship..."
+
+The loading animation should resemble a network graph being explored.
+
+Duration approximately 2–3 seconds for demo purposes.
+
+Step 4
+
+Relationship Result
+
+Present the result in an elegant report layout.
+
+Relationship Summary Card
+
+Large premium card.
+
+Display
+
+Relationship
+
+Example
+
+First Cousins
+
+Below
+
+"Both individuals share the same grandfather."
+
+Include:
+
+Relationship Type
+Closest Common Ancestor
+Shared Family Branch
+Generational Distance
+Relationship Confidence
+Verification Status
+
+Example
+
+Relationship
+
+First Cousin
+
+--------------------------------
+
+Common Ancestor
+
+Sheikh Ahmad bin Abdullah
+
+--------------------------------
+
+Shared Branch
+
+Al Haddad
+
+--------------------------------
+
+Generational Distance
+
+4 Generations
+
+--------------------------------
+
+Verification
+
+Verified
+Interactive Family Connection Diagram
+
+Display a simplified family tree containing only the required path.
+
+Do NOT display the full genealogy.
+
+Example
+
+                 Sheikh Ahmad
+
+                       │
+
+         ┌─────────────┴─────────────┐
+
+     Abdullah                  Ibrahim
+
+         │                           │
+
+        Ali                     Ahmad
+
+         │                           │
+
+Muhammad                 Fatimah
+
+The diagram should support:
+
+Zoom
+Pan
+Drag
+Smooth animation
+Expand node
+Collapse node
+
+Clicking any person opens their profile.
+
+Hovering a person shows a profile preview.
+
+Relationship Path
+
+Display the relationship as a vertical breadcrumb.
+
+Example
+
+Muhammad
+
+↓
+
+Father
+
+↓
+
+Grandfather
+
+↓
+
+Common Ancestor
+
+↓
+
+Grandfather
+
+↓
+
+Father
+
+↓
+
+Fatimah
+
+Highlight the Common Ancestor using a gold accent.
+
+Animate the path when displayed.
+
+Relationship Explanation
+
+Generate a natural language explanation.
+
+Example
+
+Muhammad bin Abdullah and Fatimah binti Ahmad are First Cousins.
+
+Both individuals descend from Sheikh Ahmad bin Abdullah, who is their closest verified common ancestor.
+
+Muhammad belongs to Generation 8 while Fatimah belongs to Generation 8.
+
+Because both descend from siblings, they are classified as First Cousins.
+
+This relationship has been verified through official genealogy records maintained by Rabithah Alawiyah Malaysia.
+
+The explanation should be readable by ordinary users.
+
+Avoid technical genealogy terminology whenever possible.
+
+Relationship Classification
+
+The system should automatically recognise:
+
+Direct Line
+
+Father
+Mother
+Son
+Daughter
+Grandfather
+Grandmother
+Great Grandfather
+Great Grandmother
+
+Sibling Relationships
+
+Brother
+Sister
+Half Brother
+Half Sister
+
+Extended Family
+
+Uncle
+Aunt
+Nephew
+Niece
+Great Uncle
+Great Aunt
+
+Cousins
+
+First Cousin
+Second Cousin
+Third Cousin
+Fourth Cousin
+Fifth Cousin
+First Cousin Once Removed
+Second Cousin Once Removed
+Third Cousin Twice Removed
+
+Marriage Relationships
+
+Husband
+Wife
+Father-in-law
+Mother-in-law
+Brother-in-law
+Sister-in-law
+
+Other Relationships
+
+Guardian
+Adoptive Parent
+Foster Parent
+Step Parent
+Step Child
+
+The relationship engine should be extensible for future relationship types.
+
+Generation Timeline
+
+Display a vertical timeline showing lineage.
+
+Generation 1
+
+Sheikh Abdullah
+
+↓
+
+Generation 2
+
+Ahmad
+
+↓
+
+Generation 3
+
+Ali
+
+↓
+
+Generation 4
+
+Muhammad
+
+↓
+
+Current User
+
+Highlight the selected individuals.
+
+Allow users to click each generation.
+
+Family Branch Summary
+
+Display the shared ancestral branch.
+
+Example
+
+Malaysia
+
+↓
+
+Al Haddad
+
+↓
+
+Johor Branch
+
+↓
+
+Batu Pahat
+
+↓
+
+Current Family
+
+Include branch emblem if available.
+
+Geographic Migration
+
+If migration history exists, display an animated migration path.
+
+Example
+
+Hadhramaut
+
+↓
+
+Singapore
+
+↓
+
+Johor
+
+↓
+
+Perlis
+
+↓
+
+Current Residence
+
+Include interactive map support.
+
+Verification Panel
+
+Relationship verification is critical.
+
+Display a dedicated verification section.
+
+Include:
+
+Verification Status
+
+Verified
+
+Supporting Documents
+
+✓ Birth Certificate
+
+✓ Marriage Record
+
+✓ Family Registry
+
+✓ Historical Manuscript
+
+Verified By
+
+Rabithah Genealogy Committee
+
+Last Verified
+
+Date
+
+Confidence Score
+
+High
+
+Show document thumbnails if available.
+
+Suggested Relatives
+
+Below the report display
+
+"You may also be related to"
+
+Show profile cards for nearby relatives.
+
+Examples
+
+Brother
+
+Second Cousin
+
+Great Uncle
+
+Family Branch Leader
+
+Each card contains
+
+Photo
+
+Name
+
+Relationship
+
+View Profile
+
+Download & Share
+
+Provide actions
+
+Download PDF Report
+
+Print Relationship
+
+Generate QR Code
+
+Share with Family Member
+
+Copy Relationship Link
+
+Mobile Experience
+
+The feature must be fully responsive.
+
+On mobile
+
+Use a step-by-step wizard.
+
+Step 1
+
+Select Person A
+
+↓
+
+Step 2
+
+Select Person B
+
+↓
+
+Step 3
+
+Relationship Result
+
+↓
+
+Step 4
+
+Interactive Tree
+
+↓
+
+Step 5
+
+Download Report
+
+Use large touch-friendly buttons.
+
+UX Requirements
+
+The experience should never overwhelm users.
+
+Always prioritise clarity.
+
+Avoid displaying unnecessary relatives.
+
+Display only the relationship path.
+
+Use progressive disclosure.
+
+Animate transitions smoothly.
+
+Use elegant micro-interactions.
+
+Maintain premium spacing.
+
+Use green and gold branding throughout.
+
+Technical Requirements
+
+The relationship engine should be built on a graph data model rather than nested family trees.
+
+Entities include:
+
+Person
+
+Relationship
+
+Marriage
+
+Family Branch
+
+Document
+
+Verification
+
+Timeline
+
+Migration
+
+Relationship records should support:
+
+Parent
+
+Child
+
+Spouse
+
+Sibling
+
+Guardian
+
+Adoption
+
+Step Relationship
+
+Marriage
+
+Each relationship should include:
+
+Relationship Type
+
+Verification Status
+
+Supporting Document
+
+Source
+
+Created By
+
+Approved By
+
+Date Verified
+
+AI Enhancement (Future Ready)
+
+Design the architecture to support future AI capabilities, including:
+
+Automatic relationship explanation
+Duplicate person detection
+Missing ancestor suggestions
+Incomplete lineage warnings
+Conflict detection between records
+Suggested document verification
+Natural language queries such as:
+"How am I related to Sheikh Ali?"
+"Show everyone descended from Sheikh Ahmad."
+"Who are my closest relatives in Johor?"
+Final Goal
+
+The completed feature should feel like a premium genealogy intelligence tool rather than a simple family tree viewer.
+
+Users should leave with the impression that they are exploring a living digital heritage platform that intelligently reveals family connections, preserves verified lineage, and makes centuries of genealogy easy to understand through elegant design and modern technology.

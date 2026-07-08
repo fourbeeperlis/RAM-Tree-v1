@@ -1,0 +1,674 @@
+FEATURE SPECIFICATION
+Family Analytics Dashboard (AI Prompt for TRAE)
+
+You are a Senior UX Designer, Data Visualization Expert, Dashboard Designer, Information Architect, and Full Stack Software Architect.
+
+Design and implement a premium analytics dashboard called Family Analytics Dashboard for the Rabithah Alawiyah Malaysia Digital Heritage Platform.
+
+This dashboard is not merely an administrative reporting tool.
+
+It is an executive-level intelligence center that transforms genealogy records into meaningful insights about the Alawiyyin community across Malaysia.
+
+The dashboard should combine modern business intelligence, genealogy analytics, historical preservation, and demographic visualization.
+
+The overall design should feel like a combination of:
+
+Apple Dashboard
+Stripe Analytics
+Google Analytics 4
+Tableau
+Microsoft Power BI
+Notion Dashboard
+
+The interface should be clean, elegant, premium, highly interactive, and suitable for presentations to organizational leaders.
+
+Avoid clutter.
+
+Prioritize storytelling through data.
+
+Primary Objective
+
+The dashboard should answer important strategic questions such as:
+
+How many verified descendants are recorded?
+Which generations have the largest populations?
+Which Malaysian states have the highest concentration of members?
+How has the family grown over time?
+Which family branches are expanding?
+Which records still require verification?
+How have migration patterns shaped the current community?
+
+The dashboard should help preserve heritage while supporting organizational planning.
+
+Dashboard Landing Page
+
+Create a premium executive dashboard.
+
+Top section displays large KPI summary cards.
+
+Examples:
+
+──────────────────────────────
+
+Total Registered Members
+
+18,365
+
+↑ +320 this year
+
+──────────────────────────────
+
+Verified Members
+
+16,910
+
+92%
+
+──────────────────────────────
+
+Family Branches
+
+915
+
+──────────────────────────────
+
+Historical Documents
+
+5,421
+
+──────────────────────────────
+
+Generations Recorded
+
+18
+
+──────────────────────────────
+
+States Covered
+
+14
+
+──────────────────────────────
+
+Each KPI card should include:
+
+Animated counter
+Trend indicator
+Small icon
+Percentage growth
+Click to drill down
+
+Cards should animate when loaded.
+
+Dashboard Navigation
+
+Left Sidebar
+
+Overview
+
+Members
+
+Generations
+
+Family Branches
+
+Migration
+
+Verification
+
+Historical Timeline
+
+Documents
+
+Geographic Distribution
+
+Reports
+
+AI Insights
+
+Settings
+
+Analytics Modules
+
+The dashboard should include the following major sections.
+
+1. Members by Generation
+
+Purpose:
+
+Visualize the number of members in each recorded generation.
+
+Example:
+
+Generation 1
+
+12 Members
+
+Generation 2
+
+35 Members
+
+Generation 3
+
+82 Members
+
+...
+
+Generation 12
+
+1,250 Members
+
+Generation 13
+
+1,730 Members
+
+Generation 14
+
+1,480 Members
+
+Interactive Features:
+
+Click a generation to view all members
+Filter by family branch
+Filter by state
+Filter by gender
+Filter by verification status
+
+Display additional insights:
+
+Largest Generation
+
+Fastest Growing Generation
+
+Average Family Size
+
+Median Age
+
+Living vs Deceased
+
+Birth Distribution
+
+2. Distribution by Malaysian State
+
+Display an interactive map of Malaysia.
+
+Each state should display:
+
+Total members
+Verified members
+Family branches
+Historical events
+Migration inflow
+Migration outflow
+
+Example:
+
+Perlis
+
+845 Members
+
+Johor
+
+3,200 Members
+
+Selangor
+
+2,850 Members
+
+Pulau Pinang
+
+1,140 Members
+
+Hovering over a state displays a detailed information card.
+
+Clicking a state filters the entire dashboard.
+
+Include:
+
+Heatmap
+
+Population density
+
+Branch concentration
+
+Growth rate
+
+Historical migration
+
+3. Growth Over Time
+
+Visualize how the genealogy database has expanded over decades.
+
+Support multiple views:
+
+Family Population
+
+Registered Members
+
+Verified Records
+
+Historical Documents
+
+Family Branches
+
+Display growth using an interactive timeline.
+
+Example:
+
+1850
+
+30 descendants
+
+1900
+
+120 descendants
+
+1950
+
+420 descendants
+
+2000
+
+2,800 descendants
+
+2025
+
+18,300 descendants
+
+Allow users to switch between:
+
+Annual
+
+Decade
+
+Generation
+
+Interactive controls:
+
+Zoom
+
+Pan
+
+Highlight historical milestones
+
+Overlay national historical events
+
+4. Largest Family Branches
+
+Display rankings of the most prominent family branches.
+
+Example:
+
+Al Haddad
+
+4,120 Members
+
+Al Attas
+
+2,930 Members
+
+Al Jufri
+
+2,350 Members
+
+Al Segaf
+
+1,920 Members
+
+Each branch card includes:
+
+Branch Crest
+
+Founder
+
+Country of Origin
+
+Current Population
+
+Generations
+
+States Covered
+
+Historical Timeline
+
+Migration Summary
+
+Verification Progress
+
+Clicking a branch opens a dedicated branch profile.
+
+5. Verification Progress
+
+Verification is essential for maintaining the integrity of the genealogy database.
+
+Create a verification dashboard.
+
+Display:
+
+Verified Members
+
+Pending Verification
+
+Rejected Records
+
+Incomplete Profiles
+
+Missing Documents
+
+Duplicate Records
+
+Conflict Cases
+
+Visualize verification progress.
+
+Include filters:
+
+Branch
+
+State
+
+Generation
+
+Reviewer
+
+Date
+
+Document Type
+
+Provide quick actions:
+
+Review Records
+
+Assign Reviewer
+
+Request Additional Documents
+
+Approve
+
+Reject
+
+Track average verification time.
+
+6. Family Migration Patterns
+
+Create one of the signature analytics features.
+
+Visualize historical migration over time.
+
+Example:
+
+Hadhramaut
+
+↓
+
+Singapore
+
+↓
+
+Penang
+
+↓
+
+Johor
+
+↓
+
+Perlis
+
+Display migration using:
+
+Animated flow lines
+
+Interactive map
+
+Timeline synchronization
+
+Migration cards
+
+Each migration event includes:
+
+Origin
+
+Destination
+
+Year
+
+Reason
+
+Related Individuals
+
+Supporting Documents
+
+Historical Context
+
+Allow filtering by:
+
+Family Branch
+
+Year
+
+Generation
+
+Country
+
+State
+
+AI Insights Panel
+
+Create a dedicated intelligence section.
+
+Display automatically generated insights such as:
+
+The Johor branch has experienced the fastest growth during the past three generations.
+
+Generation 12 contains the largest number of verified descendants.
+
+More than 92% of Perlis records have been verified.
+
+Migration from Johor to Perlis peaked during the 1970s.
+
+Twenty-three historical documents remain unlinked to individuals.
+
+The system should present these as executive summaries rather than raw statistics.
+
+Executive Reports
+
+Provide one-click report generation.
+
+Available reports:
+
+Family Demographics
+
+Branch Summary
+
+Verification Report
+
+Migration Report
+
+Generation Report
+
+Historical Archive Summary
+
+Community Growth
+
+Reports can be exported as:
+
+PDF
+
+Excel
+
+CSV
+
+PowerPoint
+
+Smart Filters
+
+Every dashboard component should respond instantly to filters.
+
+Global filters include:
+
+Family Branch
+
+Generation
+
+Gender
+
+State
+
+Country
+
+Verification Status
+
+Living / Deceased
+
+Birth Year
+
+Marriage Year
+
+Migration Period
+
+Document Type
+
+Scholar Status
+
+Community Role
+
+Drill Down Experience
+
+Every visualization should be interactive.
+
+Example:
+
+Click
+
+Generation 10
+
+↓
+
+Display Members
+
+↓
+
+Select Member
+
+↓
+
+Open Profile
+
+↓
+
+View Family Tree
+
+↓
+
+Relationship Finder
+
+↓
+
+Historical Timeline
+
+Every visualization becomes an entry point into the genealogy system.
+
+Dashboard Personalization
+
+Allow users to customize:
+
+Favourite reports
+
+Pinned charts
+
+Saved filters
+
+Widget layout
+
+Colour theme
+
+Quick shortcuts
+
+Mobile Dashboard
+
+The analytics dashboard should remain useful on tablets and smartphones.
+
+Features:
+
+Responsive cards
+
+Swipe between reports
+
+Expandable charts
+
+Collapsible filters
+
+Touch-friendly interactions
+
+Offline report viewing
+
+Visual Design
+
+Use a premium design language.
+
+Colour Palette:
+
+Emerald Green
+
+Forest Green
+
+Gold Accents
+
+Warm White
+
+Soft Grey
+
+Typography:
+
+Poppins
+
+Inter
+
+Large whitespace
+
+Rounded cards
+
+Glassmorphism effects
+
+Elegant shadows
+
+Subtle animations
+
+Charts should feel calm, readable, and presentation-ready.
+
+Future AI Enhancements
+
+Design the architecture to support future intelligence features.
+
+Examples:
+
+Predict future family growth
+
+Identify missing lineage records
+
+Detect duplicate individuals
+
+Recommend verification priorities
+
+Suggest branch mergers
+
+Predict migration trends
+
+Automatically summarize annual genealogy reports
+
+Natural language analytics such as:
+
+"Show the fastest growing family branch."
+
+"Which state has the highest concentration of verified descendants?"
+
+"Show migration from Johor after 1960."
+
+"Which generation contributed the most scholars?"
+
+Final Goal
+
+The Family Analytics Dashboard should serve as the executive command center for Rabithah Alawiyah Malaysia.
+
+It should transform thousands of genealogy records into clear, actionable insights through elegant visualizations, interactive exploration, and meaningful storytelling. Organization leaders, researchers, and genealogy committees should be able to understand the evolution of the Alawiyyin community at a glance while also drilling down into individual branches, members, and historical events. The dashboard should feel like a modern heritage intelligence platform rather than a traditional administrative reporting system.

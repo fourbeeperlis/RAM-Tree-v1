@@ -1,0 +1,61 @@
+@import url("https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-background: #f7f7f1;
+  --color-surface: rgba(255, 255, 255, 0.84);
+  --color-surface-strong: #edf5ee;
+  --color-primary: #0f6b4f;
+  --color-primary-deep: #0d4e3a;
+  --color-gold: #c8a24a;
+  --color-ink: #123225;
+  --color-muted: #5d6c63;
+  font-family: "Manrope", sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: var(--color-background);
+  color: var(--color-ink);
+  overflow-x: hidden;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+img {
+  display: block;
+}
+
+.font-display {
+  font-family: "Cormorant Garamond", serif;
+  letter-spacing: -0.03em;
+}
+
+.font-arabic {
+  font-family: "Amiri", serif;
+}
+
+::selection {
+  background: rgba(15, 107, 79, 0.18);
+  color: var(--color-ink);
+}
